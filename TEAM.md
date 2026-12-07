@@ -10,6 +10,6 @@ Tên nhóm: LeHaiAnh (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-LeHa
 
 ## LeHaiAnh-2A202603986
 
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
 - Đã làm gì: [viết 2–3 câu]
 - Đóng góp: 100%
